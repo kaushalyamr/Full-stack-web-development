@@ -1,0 +1,9 @@
+
+[
+  {
+    "name": "John Doe",
+    "email": "john@example.com",
+    "rating": 4,
+    "message": "Great app!"
+  }
+]
